@@ -1,12 +1,15 @@
 # Hi there, I'm Kağan Güngör 👋
 
-**Systems & Desktop Engineer | Local AI & High-Performance Architecture**
+**Systems & Desktop Engineer | Local AI & Low-Latency Architecture | Open-Source Contributor**
 
-I build high-performance, zero-telemetry native desktop applications, low-latency audio/speech pipelines, and offline-first AI integrations. Focused on system-level .NET/C#, Win32 interop, and on-device GPU acceleration.
+I specialize in building high-performance, zero-telemetry native desktop applications, low-latency audio/speech pipelines, and offline-first AI integrations. Focused on system-level .NET 9 / C#, Rust, deep Win32 interop, on-device GPU acceleration, and secure zero-trust architectures.
 
 ---
 
-### 🎙️ Featured Open Source Project: [TRWhisper](https://github.com/kagangungor/TRWhisper)
+### 🚀 Featured Projects & Open-Source Work
+
+#### 🎙️ [TRWhisper](https://github.com/kagangungor/TRWhisper) — Local Push-to-Talk AI Dictation for Windows 11
+*A completely local, privacy-first voice dictation suite built for Windows 11 and tuned for Turkish phonetics — an offline, zero-telemetry alternative to Superwhisper.*
 
 [![GitHub Release](https://img.shields.io/github/v/release/kagangungor/TRWhisper?color=0078D6&logo=github&style=flat-square)](https://github.com/kagangungor/TRWhisper/releases/latest)
 [![GitHub Stars](https://img.shields.io/github/stars/kagangungor/TRWhisper?color=yellow&logo=github&style=flat-square)](https://github.com/kagangungor/TRWhisper/stargazers)
@@ -15,46 +18,60 @@ I build high-performance, zero-telemetry native desktop applications, low-latenc
 [![.NET](https://img.shields.io/badge/.NET-9.0-512BD4?logo=dotnet&logoColor=white&style=flat-square)](https://dotnet.microsoft.com/)
 [![License](https://img.shields.io/github/license/kagangungor/TRWhisper?color=orange&style=flat-square)](https://github.com/kagangungor/TRWhisper/blob/main/LICENSE)
 
-A completely local, privacy-first **push-to-talk voice dictation application** built for Windows 11 and tuned for Turkish dictation — an offline, zero-telemetry alternative to cloud dictation tools.
+> 🆕 **Latest: [v2.2.0](https://github.com/kagangungor/TRWhisper/releases/tag/v2.2.0)** — spoken punctuation, rapid dictation-language switching, active window persona auto-detection, multi-LLM support (Claude, OpenAI, Gemini, Groq, DeepSeek, Ollama), searchable dictation history, and supply-chain integrity hardening.
 
-> 🆕 **Latest: [v2.2.0](https://github.com/kagangungor/TRWhisper/releases/tag/v2.2.0)** — spoken punctuation, a fast dictation-language switch, an AI Assistant mode, Groq / DeepSeek / Claude support, a searchable dictation history, and a round of security fixes.
+- ⚡ **In-Process Whisper.net & CUDA 13:** Near-instant local transcription (~2–3s on GPU) with in-process Whisper.net engine and automatic idle VRAM cleanup.
+- 🌊 **Real-Time Live Streaming Preview:** Words stream dynamically into a floating overlay pill with real-time waveform visualization before text insertion.
+- 🤖 **Context-Aware Personas & Active Window Detection:** Auto-detects foreground windows (VS Code, Visual Studio, Outlook, Windows Terminal, etc.) and auto-switches LLM post-processing personas (Clean, Code, Email, Bulleted Summary, Translation, AI Assistant).
+- 🗣️ **Spoken Punctuation & Fast Language Switch:** Natural voice punctuation commands ("nokta", "virgül", "yeni satır") and single-hotkey cycling across Turkish, English, German, French, and Auto-detection.
+- 📖 **Phonetic Normalization Engine:** Comprehensive rule-based Turkish grammar/suffix vowel harmony, date/currency/percentage formatting, paired with custom phonetic jargon dictionaries.
+- 🔒 **Zero-Telemetry & DPAPI Security:** Offline-first architecture where audio never leaves the machine. Cloud keys are encrypted with Windows DPAPI (machine/user bound) and never sent over plain HTTP.
+- 🛡️ **Supply-Chain Integrity:** Fail-closed pinned SHA-256 binary validation, Authenticode verification, single-line terminal paste safety, and 420+ automated unit tests.
 
-- ⚡ **In-Process Whisper.net & CUDA 13 Acceleration:** Near-instant local transcription (~2–3s on GPU) with in-process Whisper.net engine and automatic idle VRAM cleanup.
-- 🌊 **Real-Time Live Streaming Preview:** Words stream dynamically into a floating overlay pill with real-time waveform visualization before final transcription.
-- 🤖 **Context-Aware Personas & Foreground App Detection:** Detects active windows (VS Code, Visual Studio, Outlook, Windows Terminal, etc.) and auto-switches LLM post-processing personas (Clean, Code, Email, Bulleted Summary, Translation, AI Assistant) across Ollama, Gemini, OpenAI, Groq, DeepSeek, Claude and any OpenAI-compatible endpoint.
-- 🗣️ **Spoken Punctuation & Fast Language Switch:** Say "nokta", "virgül" or "yeni satır" to type punctuation, and cycle the dictation language (TR/EN/DE/FR/auto) with a single hotkey.
-- 📖 **Turkish Normalization & Phonetic Jargon Engine:** Rule-based normalization for spoken Turkish numbers, dates, currency, percentages, and suffix vowel harmony, paired with user-defined phonetic dictionaries.
-- 🔒 **Offline-First & DPAPI Security:** Audio never leaves the machine and there is zero telemetry; optional cloud LLM API keys are encrypted with Windows DPAPI (bound to your Windows account, custom entropy) and are never sent over plain HTTP.
-- ⌨️ **DirectType & Smart Clipboard Engine:** Seamless text insertion via Win32 `SendInput` / Unicode keystrokes or clipboard paste with automatic clipboard restoration.
-- 🎯 **Silero VAD & Hallucination Suppression:** Precision voice activity detection and custom heuristic filters for phantom subtitle suppression.
-- 💾 **Backup, History, Cost Control & Key Lifecycle:** ZIP backups of settings, dictionary and dictation history (API key never included, machine-bound settings never restored), a searchable dictation history, a daily cloud API call cap with block/warn modes, and API key age tracking with rotation reminders.
-- 🛡️ **Security & Supply-Chain Integrity:** Every downloaded binary and model is verified against a pinned SHA-256 digest (fail-closed), the VC++ runtime by its Microsoft signature, terminal pastes are forced to a single line so nothing auto-executes, and 420 automated unit tests guard the codebase.
-
-👉 **[Explore the Repository & Download Releases](https://github.com/kagangungor/TRWhisper)**
+👉 **[Explore TRWhisper on GitHub](https://github.com/kagangungor/TRWhisper)**
 
 ---
 
-### 🛠️ Tech Stack & Technical Expertise
+#### 🦀 [Nectar](https://github.com/kagangungor/Nectar) *(Fork & Contributor)* — Physics-Animated Dynamic Notch & Dock for Windows
+*A reactive, physics-animated notch and desktop dock built in Rust designed to elevate and replace the traditional Windows taskbar.*
 
-| Domain | Technologies & Frameworks |
+[![Upstream](https://img.shields.io/badge/Upstream-kua8%2FNectar-DEA584?logo=rust&logoColor=white&style=flat-square)](https://github.com/kua8/Nectar)
+[![Language](https://img.shields.io/badge/Language-Rust-orange?logo=rust&logoColor=white&style=flat-square)](https://www.rust-lang.org/)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2011-0078D6?logo=windows11&logoColor=white&style=flat-square)](https://github.com/kagangungor/Nectar)
+
+- 🪟 **System Tray Flyout Optimization:** Engineered responsive Win32 tray flyout placement, edge-screen bounds calculation, and animation timing.
+- 🛡️ **Lifecycle & Settings Hardening:** Implemented atomic settings import/export, resilient process termination, clean uninstallation routines, and robust weather service fallbacks.
+- ⏱️ **Timer & Pomodoro Notch Progress Bar:** Built dynamic visual edge progress tracking directly onto the notch interface.
+- 🔊 **Interactive Scroll Controls:** Added mouse-wheel scrolling directly over volume and brightness sliders for frictionless adjustments.
+- 🇹🇷 **Localization (i18n):** Contributed full Turkish language support and localization infrastructure.
+
+👉 **[Check Out My Contributions to Nectar](https://github.com/kua8/Nectar/pulls?q=author%3Akagangungor+OR+author%3AArmone0)**
+
+---
+
+### 🛠️ Tech Stack & Technical Competencies
+
+| Domain | Technologies, Frameworks & Protocols |
 |---|---|
-| **Core & Systems** | C#, .NET 9, C++, Win32 API (`WH_KEYBOARD_LL`, `SendInput`), Multi-threading & Async, Memory Optimization |
-| **Desktop UI / UX** | WPF (Windows Presentation Foundation), Modern XAML, Custom Floating Overlays, Windows Tray Integration |
-| **AI, Audio & ML** | Whisper.net, whisper.cpp, NVIDIA CUDA 13, Silero VAD, Local LLM Inference (Ollama), Gemini / OpenAI / Claude / Groq / DeepSeek APIs, DPAPI Encryption |
-| **Testing & Quality** | xUnit, Automated UI Smoke Testing, RegEx Processing Engines, Zero-Leak Memory Auditing |
-| **DevOps & Tooling** | Git, GitHub Releases, Inno Setup (Custom Pascal Scripting), PowerShell, Visual Studio |
+| **Core & Systems** | C# (.NET 9), Rust, C++, Win32 / Native APIs (`WH_KEYBOARD_LL`, `SendInput`, Shell Hooks), Multithreading & Async Pipelines, Zero-Leak Memory Auditing |
+| **Desktop UI / UX** | WPF (Windows Presentation Foundation), Modern XAML, Dynamic Notches & Docks, Custom Floating Overlays, Windows System Tray & Shell Integration |
+| **Local AI & Audio DSP** | Whisper.net, whisper.cpp, NVIDIA CUDA 13, Silero VAD, On-Device SLMs (Ollama), Multi-LLM Orchestration (Claude, Gemini, OpenAI, DeepSeek, Groq), Low-Latency Audio Streaming |
+| **Security & Architecture** | Zero-Trust Design, Windows DPAPI Encryption, Cryptographic Checksum (SHA-256) Verification, Backend AI Proxy Gateways, Rate Limiting & Input Sanitization |
+| **Web & Backend** | PHP, TypeScript, Modern CSS/JS, REST APIs, Micro-Architectures, Server-to-Server Proxying |
+| **Tooling & DevOps** | Git & GitHub Actions, Visual Studio, VS Code, Inno Setup (Pascal Scripting), PowerShell, Linux / Windows Terminal |
 
 ---
 
-### 🔭 Current Focus & Highlights
+### 🔭 Current Focus & Engineering Interests
 
-- 🚀 Architecting high-performance native desktop tools that prioritize user privacy and zero data leakage.
-- ⚡ Exploring low-latency on-device AI inference pipelines (voice-to-text, embedding models, local SLMs).
-- 🧩 Engineering deep Win32 integrations with modern .NET 9 runtimes.
+- 🚀 **On-Device Local AI:** Reducing latency in edge voice-to-text, streaming inference, and specialized local SLMs without external API dependencies.
+- 🦀 **Rust Desktop Tooling:** Exploring high-performance Windows desktop widgets, hooks, and hardware-accelerated animations in Rust.
+- 🧩 **Deep Windows OS Internals:** Bridging system-level Win32 hooks seamlessly with modern .NET 9 runtimes.
+- 🎵 **Audio Engineering & DSP:** Combining music production intuition with algorithmic audio processing and real-time visualization.
 
 ---
 
-### 📊 GitHub Analytics
+### 📊 GitHub Activity & Statistics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=kagangungor&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Kağan Güngör GitHub Stats" />
@@ -85,9 +102,9 @@ A completely local, privacy-first **push-to-talk voice dictation application** b
 
 ---
 
-### 💖 Support My Work
+### 💖 Support My Open-Source Work
 
-If you find my open-source projects useful or they saved you time, consider buying me a coffee to support continued development:
+If my open-source projects or contributions have been helpful to you, consider supporting continued development:
 
 <a href="https://buymeacoffee.com/kagangungor" target="_blank">
   <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="42">
@@ -95,4 +112,4 @@ If you find my open-source projects useful or they saved you time, consider buyi
 
 <br/><br/>
 
-⭐️ *If you find my open-source projects useful, feel free to drop a star on the repositories!*
+⭐ *Feel free to explore my repositories, test out the tools, or drop a star if you find something useful!*
