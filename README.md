@@ -17,7 +17,7 @@ I build native, zero-telemetry Windows software that pairs deep OS integration (
 ### Featured Projects
 
 #### [Fern](https://github.com/kagangungor/Fern) — Physics-Animated Notch & Taskbar-Replacement Dock for Windows 11
-*A reactive native desktop layer combining media, hardware controls, privacy indicators, and AI agent awareness.*
+*Productivity, media, hardware control, and AI agent awareness in one native layer for Windows 11.*
 
 [![Release](https://img.shields.io/github/v/release/kagangungor/Fern?style=flat-square&color=16a34a&logo=github)](https://github.com/kagangungor/Fern/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/kagangungor/Fern/total?style=flat-square&color=2ea44f&logo=github)](https://github.com/kagangungor/Fern/releases)
@@ -25,10 +25,11 @@ I build native, zero-telemetry Windows software that pairs deep OS integration (
 [![Stack](https://img.shields.io/badge/Stack-Rust_%C2%B7_Tauri_2_%C2%B7_React_19_%C2%B7_Win32-DEA584?style=flat-square&logo=rust&logoColor=white)](https://github.com/kagangungor/Fern)
 [![License](https://img.shields.io/github/license/kagangungor/Fern?style=flat-square&color=orange)](https://github.com/kagangungor/Fern/blob/main/LICENSE)
 
-- **Taskbar & DWM Shell Layer:** Mirrors pinned apps with live DWM window previews, native Windows system tray flyout integration, `Win+1..9` switching, per-monitor rules, and automatic taskbar restoration.
-- **Media, Hardware & Privacy:** Spring-animated notch with click-to-seek synchronized lyrics, per-app dock scroll volume mixer, DDC/CI external monitor brightness, split Bluetooth battery levels (left/right/case), Privacy Aura, and global mic mute (`Ctrl+F1`).
-- **AI Agent Companion (`Fernie`):** Automatic Claude Code hooks and an authenticated loopback HTTP API (`/activity`, `/ask`) for interactive `Allow / Deny` prompt approval directly from the notch.
-- **Rendering & Resource Control:** Solid, Frosted Glass, Liquid Glass, and Material You styles alongside on-demand secondary windows and Memory Saver mode.
+- **Taskbar & DWM Shell Layer:** Mirrors pinned apps with live DWM window previews, browser profile splitting, native Windows system tray flyout integration, `Win+1..9` switching, per-monitor rules, and automatic taskbar restoration.
+- **Quick Launcher:** Built-in Spotlight-style search (`Alt+Space`) for apps, running windows, files (optional Everything IPC), live math, web search, and bilingual quick commands.
+- **Notch AI Chat & Agents (`Fernie`):** Chat with Claude, ChatGPT, or Gemini via encrypted API keys or local CLIs, with live model discovery, image attachments, and automatic fallback. Fernie tracks concurrent Claude Code sessions with inline `Allow / Deny` prompt approval.
+- **Media, Calendar & Hardware:** Spring-animated notch with click-to-seek synchronized lyrics, drag-to-arrange Control Center, Calendar with tasks and `.ics` / CalDAV sync, per-app dock scroll volume mixer, DDC/CI external monitor brightness, split Bluetooth battery levels (left/right/case), Privacy Aura, and global mic mute (`Ctrl+F1`).
+- **Rendering & Performance:** Solid, Frosted Glass, Liquid Glass, and Material You styles, Fullscreen Direct-Flip Protection for zero game overhead, Memory Saver mode, and English & Turkish UI.
 
 ---
 
@@ -47,14 +48,28 @@ I build native, zero-telemetry Windows software that pairs deep OS integration (
 
 ---
 
+#### [skills](https://github.com/kagangungor/skills) — Agent Skills for Claude Code, Codex, Cursor & Gemini CLI
+*Small, focused `SKILL.md` files I write and use every day, packaged so any coding agent can load them.*
+
+[![Stars](https://img.shields.io/github/stars/kagangungor/skills?style=flat-square&color=eab308&logo=github)](https://github.com/kagangungor/skills/stargazers)
+[![Format](https://img.shields.io/badge/Format-Agent_Skills-D97757?style=flat-square&logo=claude&logoColor=white)](https://agentskills.io)
+[![License](https://img.shields.io/github/license/kagangungor/skills?style=flat-square&color=orange)](https://github.com/kagangungor/skills/blob/main/LICENSE)
+
+- **One-Command Install:** `npx skills add kagangungor/skills` installs into most coding agents; each skill can also be installed on its own.
+- **Scanned Before Publishing:** Every skill ships with an [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector) security report, plus a skill that scans third-party skills before they are installed.
+- **Practical Coverage:** Accessible UI rules, design references, skill discovery, and Supabase Row Level Security.
+
+---
+
 ### Technical Stack
 
 | Domain | Technologies & Capabilities |
 |---|---|
-| **Systems & Native Windows** | Rust, C# (.NET 9), Win32 APIs (`DWM`, `WH_KEYBOARD_LL`, `SendInput`, Shell & Registry), COM, Core Audio, DDC/CI, Multi-Monitor Geometry |
-| **Desktop UI & Rendering** | Tauri 2 (WebView2), WPF / XAML, React 19, TypeScript, Tailwind CSS, Framer Motion |
-| **Local AI & Audio DSP** | Whisper.net, `whisper.cpp`, NVIDIA CUDA 13, Silero VAD, Ollama, Multi-LLM Orchestration (Claude, Gemini, OpenAI, Groq, DeepSeek) |
+| **Systems & Native Windows** | Rust, C# (.NET 9), Win32 APIs (`DWM`, `WH_KEYBOARD_LL`, `SendInput`, Shell & Registry), COM, Core Audio, DDC/CI, Multi-Monitor Geometry, Everything IPC, CalDAV / `.ics` |
+| **Desktop UI & Rendering** | Tauri 2 (WebView2), WPF / XAML, React 19, TypeScript, Tailwind CSS, Framer Motion, English & Turkish i18n |
+| **Local AI & Audio DSP** | Whisper.net, `whisper.cpp`, NVIDIA CUDA 13, Silero VAD, Ollama, Multi-LLM Orchestration & In-App Chat (Claude, Gemini, OpenAI, Groq, DeepSeek), Claude Code Hooks |
 | **Security & Integrity** | Windows DPAPI, Windows Credential Manager, SHA-256 Binary Verification, Authenticode Validation, Authenticated Local IPC |
+| **Agent Tooling** | Agent Skills (`SKILL.md`), skills CLI, NVIDIA SkillSpector, Claude Code, Codex, Cursor, Gemini CLI |
 | **Tooling & Packaging** | Vite, GitHub Actions, NSIS, Inno Setup, PowerShell |
 
 ---
