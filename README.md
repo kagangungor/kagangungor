@@ -8,7 +8,7 @@ I build native, zero-telemetry Windows software that pairs deep OS integration (
   <a href="https://kagangungor.com"><img src="https://img.shields.io/badge/Website-kagangungor.com-181717?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://linkedin.com/in/kagangungor208"><img src="https://img.shields.io/badge/LinkedIn-Kağan_Güngör-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/kaganismy"><img src="https://img.shields.io/badge/X-@kaganismy-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
-  <a href="mailto:kagangungor@dlinemedia.com"><img src="https://img.shields.io/badge/Email-kagangungor@dlinemedia.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:contact@kagangungor.com"><img src="https://img.shields.io/badge/Email-contact@kagangungor.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://buymeacoffee.com/kagangungor"><img src="https://img.shields.io/badge/Sponsor-Buy_Me_A_Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee" /></a>
 </p>
 
